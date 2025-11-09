@@ -1,0 +1,50 @@
+.login-form {
+    max-width: 380px;
+    margin: 48px auto 48px auto;
+    background: var(--background-alt);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 32px 48px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 18px;
+}
+.login-form label {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+.login-form input[type="text"],
+.login-form input[type="password"],
+.login-form input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1em;
+    margin-bottom: 10px;
+    background: #f4f6fb;
+    transition: border 0.18s;
+}
+.login-form input:focus {
+    border: 1.5px solid var(--primary-color);
+    outline: none;
+}
+.login-form button[type="submit"] {
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+.login-form .error {
+    color: #e74c3c;
+    text-align: center;
+    margin-bottom: 8px;
+}
+.login-form .register-link {
+    text-align: center;
+    margin-top: 10px;
+}
+

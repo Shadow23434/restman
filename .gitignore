@@ -1,0 +1,93 @@
+# Maven / Java webapp .gitignore
+
+# Maven target directory
+target/
+# keep the maven wrapper jar
+!.mvn/wrapper/maven-wrapper.jar
+# allow module-level target/build folders to be committed if they are inside source trees
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Common build directories
+build/
+out/
+
+# IDEA (IntelliJ)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+.apt_generated
+.factorypath
+.sts4-cache
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Compiled class files
+*.class
+
+# Packaged archives
+*.jar
+*.war
+*.ear
+
+# Dependency directories (if accidentally committed by build tools)
+node_modules/
+
+# IDE history / local env
+.history/
+.env
+.env.*
+
+# Maven specific
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.properties
+
+# Avoid committing local credentials or secrets (project-root local overrides only)
+# NOTE: keep committed resource files under src/main/resources unless you intentionally move credentials there
+db.properties.local
+secrets.properties
+db.properties
+
+# Coverage / reports
+jacoco.exec
+.coverage
+
+# Misc
+*.keystore
+
+# Keep this repository's maven wrapper jar (already explicitly allowed above)
+.mvn/wrapper/maven-wrapper.jar

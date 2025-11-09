@@ -1,0 +1,81 @@
+:root {
+    --primary-color: #5b72f2;
+    --primary-color-light: #7e91f7;
+    --primary-color-dark: #3b4bb8;
+}
+.dish-detail-container {
+    text-align: center;
+    max-width: 600px;
+    margin: 24px auto;
+    padding: 16px 28px 16px 28px;
+    border-radius: var(--border-radius);
+    background: var(--background-alt);
+    box-shadow: var(--shadow);
+    border: 2px solid var(--primary-color);
+}
+.dish-detail-container img {
+    margin-bottom: 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(91,114,242,0.11);
+    border: 2px solid #e0e7ff;
+    background: #f8fafc;
+}
+.dish-detail-container h2 {
+    margin-top: 0;
+    font-size: 2em;
+    font-weight: 700;
+    text-align: center;
+}
+.dish-detail-container .price {
+    color: var(--primary-color-dark);
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-align: center;
+}
+.dish-detail-container .status {
+    margin-top: 8px;
+    color: var(--primary-color);
+    text-align: center;
+    font-weight: 500;
+}
+.dish-detail-container .status-available {
+    color: #22b573;
+    font-weight: bold;
+}
+.dish-detail-container .status-soldout {
+    color: #e74c3c;
+    font-weight: bold;
+}
+.dish-detail-container p {
+    font-size: 1.08em;
+    color: #333;
+    margin-top: 18px;
+    text-align: justify;
+}
+.desc-toggle-btn {
+    color: #5b72f2;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+.desc-toggle-btn:hover {
+    text-decoration: underline;
+}
+
+.desc-toggle-btn { color: #5b72f2; background: none; border: none; cursor: pointer; font-weight: bold; }
+
+.desc-toggle-btn:hover { text-decoration: underline; }
+
+.button-row { text-align: left; margin-bottom: 12px; }
+
+@media (max-width: 700px) {
+    .dish-detail-container {
+        padding: 12px 2vw;
+    }
+    .dish-detail-container h2 {
+        font-size: 1.3em;
+    }
+}
