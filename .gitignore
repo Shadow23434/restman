@@ -91,3 +91,4 @@ jacoco.exec
 
 # Keep this repository's maven wrapper jar (already explicitly allowed above)
 .mvn/wrapper/maven-wrapper.jar
+/bin/
